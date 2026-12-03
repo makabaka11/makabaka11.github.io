@@ -6,7 +6,7 @@
 
 <link rel='canonical' href='https://www.retr0.xyz/p/1.23-sql%E6%B3%A8%E5%85%A5%E7%B3%BB%E5%88%97-3/'>
 
-<link rel="stylesheet" href="/scss/style.min.66e1db469932c157742a510f29ec233f5774707fc535b4401b4bd77c88d4e3bd.css"><meta property='og:title' content="1.23 SQL注入系列-3">
+<link rel="stylesheet" href="/scss/style.min.8c66fcc16de3dc59db4b795dd7baee649df4c606af5dae217f28c63dd6ee5d8c.css"><meta property='og:title' content="1.23 SQL注入系列-3">
 <meta property='og:description' content="应对WAF(网页防火墙) 过滤空格 使用下面的URL编码尝试替代空格：\n%20 标准空格\n%09 水平tab键\n%0a 新建一行\n%0c 新建一页\n%0d 回车键\n%0b 垂直tab键\n%a0 也是空格键\n特殊的，对于两个不同语法单元之间的空格也可以用运算符来代替：\n">
 <meta property='og:url' content='https://www.retr0.xyz/p/1.23-sql%E6%B3%A8%E5%85%A5%E7%B3%BB%E5%88%97-3/'>
 <meta property='og:site_name' content='Retr0的小窝'>
@@ -82,7 +82,7 @@
         
         <div class="site-meta">
             <h1 class="site-name"><a href="/">Retr0的小窝</a></h1>
-            <h2 class="site-description">我的性格真的很糟糕吗？</h2>
+            <h2 class="site-description">Ah Shit, Here We Go Again.</h2>
         </div>
     </header><ol class="menu-social">
             
@@ -358,7 +358,7 @@
         <li><a href="#补充">补充</a></li>
       </ol>
     </li>
-    <li><a href="#利用insertupdate和delete进行注入-">利用insert、update和delete进行注入 <strong>[1]</strong></a>
+    <li><a href="#利用insertupdate和delete进行注入-1">利用insert、update和delete进行注入 <strong>[1]</strong></a>
       <ol>
         <li><a href="#思路简要说明">思路简要说明</a></li>
         <li><a href="#本地测试">本地测试</a></li>
@@ -612,7 +612,7 @@
 <li><strong>增加干扰</strong></li>
 </ol>
 <p><code>union all %a0 select</code></p>
-<h2 id="利用insertupdate和delete进行注入-">利用insert、update和delete进行注入 <strong>[1]</strong>
+<h2 id="利用insertupdate和delete进行注入-1">利用insert、update和delete进行注入 <strong>[1]</strong>
 </h2><h3 id="思路简要说明">思路简要说明
 </h3><p><code>insert</code>、<code>update</code>、<code>delete</code>注入的本质是<strong>参数未经过滤</strong>，攻击者可在语句的关键位置插入恶意 SQL 片段，利用数据库执行特性获取敏感数据，核心常用方法为报错注入，具体应用场景如下：</p>
 <ol>
@@ -1584,7 +1584,7 @@ html[data-scheme="dark"] {
             
         
         发表了151篇文章 · 
-        总计252.75k字
+        总计252.66k字
     </section>
 
     

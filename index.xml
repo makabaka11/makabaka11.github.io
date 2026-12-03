@@ -15010,7 +15010,7 @@ nuclei -t C:\Users\Administrator\nuclei-templates\http\vulnerabilities\fastjson\
 &lt;li&gt;&lt;strong&gt;增加干扰&lt;/strong&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;p&gt;&lt;code&gt;union all %a0 select&lt;/code&gt;&lt;/p&gt;
-&lt;h2 id=&#34;利用insertupdate和delete进行注入-&#34;&gt;利用insert、update和delete进行注入 &lt;strong&gt;[1]&lt;/strong&gt;
+&lt;h2 id=&#34;利用insertupdate和delete进行注入-1&#34;&gt;利用insert、update和delete进行注入 &lt;strong&gt;[1]&lt;/strong&gt;
 &lt;/h2&gt;&lt;h3 id=&#34;思路简要说明&#34;&gt;思路简要说明
 &lt;/h3&gt;&lt;p&gt;&lt;code&gt;insert&lt;/code&gt;、&lt;code&gt;update&lt;/code&gt;、&lt;code&gt;delete&lt;/code&gt;注入的本质是&lt;strong&gt;参数未经过滤&lt;/strong&gt;，攻击者可在语句的关键位置插入恶意 SQL 片段，利用数据库执行特性获取敏感数据，核心常用方法为报错注入，具体应用场景如下：&lt;/p&gt;
 &lt;ol&gt;
